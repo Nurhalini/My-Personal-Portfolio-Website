@@ -5,7 +5,6 @@
   const $ = (selector) => document.querySelector(selector);
   const $$ = (selector) => Array.from(document.querySelectorAll(selector));
 
-  const DEFAULT_AVATAR = "assets/portrait.webp";
   const CHANNELS = {
     github: "GitHub",
     linkedin: "LinkedIn",
@@ -186,7 +185,7 @@
     }
 
     $("#bio").textContent = p.bio;
-    $("#portrait").src = p.photo || DEFAULT_AVATAR;
+    $("#portrait").src = p.photo;
     $("#portrait").alt = p.photo
       ? "Profile picture of " + p.name
       : "Illustrated profile placeholder";
